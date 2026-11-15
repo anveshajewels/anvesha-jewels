@@ -1312,7 +1312,7 @@
     document.querySelector("[data-quote-card]").innerHTML =
       '<div class="modal-top"><p class="eyebrow">Your personal quote</p>' +
       '<button data-close-quote aria-label="Close">' + I.close + '</button></div>' +
-      '<h2 class="display h-lg">A little closer to<br>your perfect piece.</h2>' +
+      '<h2 class="display h-lg">A little closer to <br>your perfect piece.</h2>' +
       '<div class="modal-item"><img src="' + p.img + '" alt="' + esc(p.name) + '">' +
         '<div><h3 class="display">' + esc(p.name) + '</h3><p class="code">' + p.code + '</p>' +
         '<p class="spec">' + esc(selection) + '</p></div></div>' +
