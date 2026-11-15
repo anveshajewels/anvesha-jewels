@@ -2533,11 +2533,10 @@ html.lenis,html.lenis body{height:auto}
   .cat-hero:not(.cat-hero--search):not(.cat-hero--sub) img{height:100%!important;min-height:0!important;object-position:center 60%}
 }
 
-/* product page: share row under "Request a quote" */
-.pdp-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
-.pdp-share__label{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.pdp-share__btn{display:inline-flex;align-items:center;gap:7px;padding:0;background:none;border:0;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
-.pdp-share__btn svg{width:18px;height:18px;color:var(--emerald)}
-.pdp-share__btn[data-share-wa] svg{color:#25D366}
-.pdp-share__btn:hover{color:var(--emerald)}
-.pdp-share__btn[hidden]{display:none}
+/* product page: share button on the photo, under the zoom button */
+.pdp-share-btn{top:58px!important}
+.pdp-share-pop{position:absolute;z-index:3;top:58px;right:58px;display:flex;flex-direction:column;min-width:170px;padding:6px;background:#fff;box-shadow:0 14px 34px -14px rgba(20,20,20,.35),0 0 0 1px rgba(20,20,20,.06)}
+.pdp-share-pop[hidden]{display:none}
+.pdp-share-pop a,.pdp-share-pop button{display:flex;align-items:center;gap:10px;padding:10px 12px;background:none;border:0;font:inherit;font-size:14px;color:var(--ink);text-align:left;cursor:pointer}
+.pdp-share-pop a:hover,.pdp-share-pop button:hover{background:var(--cream,#F4EFE8)}
+.pdp-share-pop svg{width:18px;height:18px;color:var(--emerald)}
