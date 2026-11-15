@@ -1185,7 +1185,33 @@
           : "") +
       '<div class="pdp-cta"><button class="btn btn--solid" data-request>Request a quote ' + I.chat + '</button>' +
         '<p class="pdp-sel"><span data-selection></span><span>Continue with your selection on WhatsApp.</span></p></div>' +
-      '';
+      '<div class="pdp-share" data-share><span class="pdp-share__label">Share</span>' +
+        '<a class="pdp-share__btn" data-share-wa target="_blank" rel="noopener" aria-label="Share on WhatsApp">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg>WhatsApp</a>' +
+        '<button class="pdp-share__btn" data-share-copy aria-label="Copy link">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Copy link</span></button>' +
+        '<button class="pdp-share__btn" data-share-more hidden aria-label="More sharing options">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>More</button>' +
+      '</div>';
+
+    /* share this piece: WhatsApp, copy link, and the phone's own share sheet (Instagram, Telegram, etc.) */
+    (function () {
+      var url = location.origin + "/product/" + D.slug(p);
+      var text = p.name + " by Anvesha Jewels";
+      var box = document.querySelector("[data-share]");
+      box.querySelector("[data-share-wa]").href = "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url);
+      var copyBtn = box.querySelector("[data-share-copy]");
+      copyBtn.addEventListener("click", function () {
+        var done = function () { copyBtn.querySelector("span").textContent = "Link copied"; setTimeout(function () { copyBtn.querySelector("span").textContent = "Copy link"; }, 2000); };
+        if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt("Copy this link:", url); });
+        else prompt("Copy this link:", url);
+      });
+      if (navigator.share) {
+        var more = box.querySelector("[data-share-more]");
+        more.hidden = false;
+        more.addEventListener("click", function () { navigator.share({ title: text, text: text, url: url }).catch(function () {}); });
+      }
+    })();
 
     document.querySelector("[data-pdp-detail]").innerHTML =
       '<div><h2 class="display h-md">The details that make it yours.</h2><p class="p">' + esc(p.detail) + '</p></div>' +
