@@ -1,7 +1,6 @@
 """Site icons from one master: python3 scripts/seo-icons.py
 
-assets/icons/icon-1024.png is the Anvesha monogram (Cormorant Garamond "A" in white on emerald #184736
-with the gold sparkle from the logo). Every browser tab, bookmark, home-screen and search-result icon is
+assets/icons/icon-1024.png is the client's hand-drawn "Aj" monogram with its sparkle, in white on emerald #184736. Every browser tab, bookmark, home-screen and search-result icon is
 cut from it, so replacing that one file and re-running this updates them all.
 
 Search engines want a square icon in a multiple of 48px (Google) at a stable address, so /favicon.ico
