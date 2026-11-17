@@ -206,7 +206,8 @@
       "meta": "Diamond accents · Cuff",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "cuff",
@@ -225,6 +226,7 @@
       "meta": "Diamond-set · Fine chain",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -244,7 +246,8 @@
       "meta": "Diamond-set · Bangle",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -263,7 +266,8 @@
       "meta": "Polished gold · Oval links",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "none",
       "style": "link",
@@ -282,6 +286,7 @@
       "meta": "Diamond accents · Double chain",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -952,7 +957,8 @@
       "meta": "Diamond-set · Huggies",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -971,7 +977,8 @@
       "meta": "Oval diamonds · Studs",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "oval",
       "style": "studs",
@@ -991,7 +998,8 @@
       "meta": "Three diamonds · Drops",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1010,6 +1018,7 @@
       "meta": "Diamond-set · Curved",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -2577,7 +2586,8 @@
       "meta": "Oval diamond · Pendant",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "oval",
       "style": "pendant",
@@ -2597,7 +2607,8 @@
       "meta": "Three diamonds · Drop",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "drop",
@@ -2616,6 +2627,7 @@
       "meta": "Diamond-set · Curved bar",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -2636,7 +2648,8 @@
       "meta": "Diamond-set · Open circle",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2657,6 +2670,7 @@
       "meta": "Diamond accents · Fine chain",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -3201,6 +3215,7 @@
       "meta": "Diamond choker · Classic",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -3221,7 +3236,8 @@
       "meta": "Diamond necklace · Festive",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "festive",
@@ -3241,7 +3257,8 @@
       "meta": "Diamond necklace · Statement",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "statement",
@@ -3261,6 +3278,7 @@
       "meta": "Diamond choker · Contemporary",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -3281,6 +3299,7 @@
       "meta": "Fancy cut diamonds · Choker",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
@@ -3322,7 +3341,8 @@
       "meta": "Round diamond · Halo",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3361,7 +3381,8 @@
       "meta": "Oval diamond · Solitaire",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "oval",
       "style": "solitaire",
@@ -3380,7 +3401,8 @@
       "meta": "Three diamonds · Classic",
       "metal": [
         "gold",
-        "rose-gold"
+        "rose-gold",
+        "silver"
       ],
       "diamond": "round",
       "style": "classic",
@@ -3399,6 +3421,7 @@
       "meta": "Diamond-set · Sculptural",
       "metal": [
         "gold",
+        "rose-gold",
         "silver"
       ],
       "diamond": "round",
