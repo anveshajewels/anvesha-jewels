@@ -1175,7 +1175,7 @@
         '<div class="opt-row">' + chips("metal", metals) + '</div></div>' +
       '<div class="opt" data-karat-block><div class="opt-head"><span>Gold purity</span><span data-out="karat"></span></div>' +
         '<div class="opt-row">' + chips("karat", D.karats) + '</div>' +
-        '<p class="opt-note">Karat applies to Gold and Rose Gold. Silver is quoted without a karat selection.</p></div>' +
+        '</div>' +
       (p.diamond !== "none"
         ? '<div class="opt"><div class="opt-head"><span>Diamond preference</span><span data-out="diamond"></span></div>' +
           '<div class="opt-row" style="grid-template-columns:1fr 1fr">' + chips("diamond", D.diamonds) + '</div></div>'

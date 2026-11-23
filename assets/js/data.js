@@ -186,8 +186,7 @@
       "meta": "Round diamonds · Line",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -206,8 +205,7 @@
       "meta": "Diamond accents · Cuff",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "cuff",
@@ -226,8 +224,7 @@
       "meta": "Diamond-set · Fine chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -246,8 +243,7 @@
       "meta": "Diamond-set · Bangle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -266,8 +262,7 @@
       "meta": "Polished gold · Oval links",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -286,8 +281,7 @@
       "meta": "Diamond accents · Double chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -306,8 +300,7 @@
       "meta": "Bezel settings · Smooth continuous fire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -327,8 +320,7 @@
       "meta": "Polished open cuff · Modern contour",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "cuff",
@@ -348,8 +340,7 @@
       "meta": "Round diamond stations · Hinged bangle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -369,8 +360,7 @@
       "meta": "Elongated links · Diamond accent",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "link",
@@ -390,8 +380,7 @@
       "meta": "Graduated stones · Evening statement",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -412,8 +401,7 @@
       "meta": "Textured gold · Diamond finials",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "cuff",
@@ -433,8 +421,7 @@
       "meta": "Pavé-encrusted edge · Daily elegance",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -454,8 +441,7 @@
       "meta": "Fine gold chain · Minimal charm",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -475,8 +461,7 @@
       "meta": "Linear baguette diamonds · Pure luxury",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -496,8 +481,7 @@
       "meta": "Geometric terminals · Gold shine",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "cuff",
@@ -517,8 +501,7 @@
       "meta": "Double row micro-pavé · Hinged lock",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -538,8 +521,7 @@
       "meta": "Rounded curb links · Polished gold",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -559,8 +541,7 @@
       "meta": "Mirrored settings · Amplified light",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -580,8 +561,7 @@
       "meta": "Hand-finished facets · Stackable",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "bangle",
@@ -601,8 +581,7 @@
       "meta": "Gold sphere stations · Delicate fit",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -622,8 +601,7 @@
       "meta": "Twin rows of brilliance · Open cuff",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "cuff",
@@ -643,8 +621,7 @@
       "meta": "Substantial bold links · Luxe finish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -664,8 +641,7 @@
       "meta": "Sleek channel walls · Timeless line",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -685,8 +661,7 @@
       "meta": "Brushed gold band · Modern drape",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "cuff",
@@ -706,8 +681,7 @@
       "meta": "Pavé bar on fine cable chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -727,8 +701,7 @@
       "meta": "All-around diamonds · Hidden clasp",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -748,8 +721,7 @@
       "meta": "Classic Italian pattern · Accent clasp",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "link",
@@ -769,8 +741,7 @@
       "meta": "Layered delicate chains · Shimmer",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -790,8 +761,7 @@
       "meta": "Ergonomic wrist fit · Pavé top",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -811,8 +781,7 @@
       "meta": "Step-cut baguettes · Minimal cuff",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "cuff",
@@ -832,8 +801,7 @@
       "meta": "Rhythmic clusters · Continuous line",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -853,8 +821,7 @@
       "meta": "Entwined gold threads · Timeless",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "bangle",
@@ -874,8 +841,7 @@
       "meta": "Interlocking loops · Diamond pavé",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -895,8 +861,7 @@
       "meta": "Articulated charm · Sleek bangle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -916,8 +881,7 @@
       "meta": "Solid gold curb · Confident profile",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -937,8 +901,7 @@
       "meta": "Round diamonds · Studs",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -957,8 +920,7 @@
       "meta": "Diamond-set · Huggies",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -977,8 +939,7 @@
       "meta": "Oval diamonds · Studs",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "studs",
@@ -998,8 +959,7 @@
       "meta": "Three diamonds · Drops",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1018,8 +978,7 @@
       "meta": "Diamond-set · Curved",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -1039,8 +998,7 @@
       "meta": "Diamond-set · Hoops",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1059,8 +1017,7 @@
       "meta": "Micro-pavé diamonds · Hinged clicker",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1080,8 +1037,7 @@
       "meta": "Diamond studs · Pavé halo border",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1101,8 +1057,7 @@
       "meta": "Graduated drops · Liquid movement",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1122,8 +1077,7 @@
       "meta": "Polished round form · Daily essential",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1143,8 +1097,7 @@
       "meta": "Bespoke cut · Clean geometric flash",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1164,8 +1117,7 @@
       "meta": "Intricate chandelier · Gala radiance",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1185,8 +1137,7 @@
       "meta": "Sculptural twist · Medium diameter",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1206,8 +1157,7 @@
       "meta": "Teardrop diamonds · Articulated post",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "drop",
@@ -1227,8 +1177,7 @@
       "meta": "Clean cup setting · Sits flush",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1248,8 +1197,7 @@
       "meta": "Climbing curve · Traces the lobe",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -1269,8 +1217,7 @@
       "meta": "Elongated oval hoop · Forward pavé",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1290,8 +1237,7 @@
       "meta": "Trio of descending diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1311,8 +1257,7 @@
       "meta": "Step-cut baguettes · Modern cluster",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1332,8 +1277,7 @@
       "meta": "Traditional Bali hoop · Pavé rim",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1353,8 +1297,7 @@
       "meta": "Delicate box chain · Floating stone",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1374,8 +1317,7 @@
       "meta": "Diamond ray cluster · Radiant focal point",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1396,8 +1338,7 @@
       "meta": "Interlocking circles · Pavé sparkle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1417,8 +1358,7 @@
       "meta": "Featherweight wire · Large circle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1438,8 +1378,7 @@
       "meta": "Horizontal gold bar · Micro diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1459,8 +1398,7 @@
       "meta": "Petal arrangement · Diamond danglers",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1480,8 +1418,7 @@
       "meta": "Brushed gold texture · Compact hug",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1501,8 +1438,7 @@
       "meta": "Four-corner brilliant · Platinum post",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1522,8 +1458,7 @@
       "meta": "Flexible chain link · Subtle shimmer",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1543,8 +1478,7 @@
       "meta": "Heritage rounded Bali · High polish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1564,8 +1498,7 @@
       "meta": "Open pear silhouette · Pavé border",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1585,8 +1518,7 @@
       "meta": "Soft square halo · Diamond centre",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1606,8 +1538,7 @@
       "meta": "Faceted reflection · Modern silhouette",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "hoops",
@@ -1627,8 +1558,7 @@
       "meta": "Lattice framework · Diamond accents",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1648,8 +1578,7 @@
       "meta": "Minimal three-prong · Pure light",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1669,8 +1598,7 @@
       "meta": "Scattered diamond stars · Fine hoop",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1690,8 +1618,7 @@
       "meta": "Multi-stone cascade · Red carpet glam",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1711,8 +1638,7 @@
       "meta": "Graceful gold loop · Pavé tip",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -1732,8 +1658,7 @@
       "meta": "Concentric rings · Articulated swing",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1753,8 +1678,7 @@
       "meta": "Ultra-comfy sleep-in huggies",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1774,8 +1698,7 @@
       "meta": "Botanical vines · Diamond blossom",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1795,8 +1718,7 @@
       "meta": "Connecting chain · Dual piercing look",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1816,8 +1738,7 @@
       "meta": "Geometric bezel · Modern everyday",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1838,8 +1759,7 @@
       "meta": "Figure-eight silhouette · Pavé front",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1859,8 +1779,7 @@
       "meta": "Spectacular evening chandelier",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1880,8 +1799,7 @@
       "meta": "Four brilliant stones in a clover",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1901,8 +1819,7 @@
       "meta": "Hexagonal outer edge · Crisp profile",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "hoops",
@@ -1922,8 +1839,7 @@
       "meta": "Clean column of baguette diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1943,8 +1859,7 @@
       "meta": "Pavé crescent · Quiet signature",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -1964,8 +1879,7 @@
       "meta": "Bespoke statement drops · Heirloom",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -1985,8 +1899,7 @@
       "meta": "Solid gold signet · Beveled edges",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -2005,8 +1918,7 @@
       "meta": "Flush-set diamond · Brushed finish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -2025,8 +1937,7 @@
       "meta": "Satin finish band · Polished step edge",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -2045,8 +1956,7 @@
       "meta": "Architectural fluting · Solid profile",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -2065,8 +1975,7 @@
       "meta": "Channel-set black diamonds · Modern",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -2085,8 +1994,7 @@
       "meta": "Faceted facets · Confident silhouette",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -2105,8 +2013,7 @@
       "meta": "Single inset point of light · Heavy gold",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -2125,8 +2032,7 @@
       "meta": "Contrasting metals · Clean seam",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -2145,8 +2051,7 @@
       "meta": "Substantial curb links · Custom box lock",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -2165,8 +2070,7 @@
       "meta": "Interlocked oval links · High polish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -2185,8 +2089,7 @@
       "meta": "Bezel diamond accents · Heavy cable",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -2205,8 +2108,7 @@
       "meta": "Square links · Crisp geometric drape",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -2225,8 +2127,7 @@
       "meta": "Brushed finish links · Understated weight",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -2245,8 +2146,7 @@
       "meta": "Sculpted gold ID bar · Double chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "link",
@@ -2265,8 +2165,7 @@
       "meta": "Solid oval bangle · Flush closure",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bangle",
@@ -2285,8 +2184,7 @@
       "meta": "Diamond-cut rope pattern · Rich shimmer",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -2305,8 +2203,7 @@
       "meta": "Substantial box chain · Geometric locket",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -2325,8 +2222,7 @@
       "meta": "Directional star motif · Concealed hinge",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2345,8 +2241,7 @@
       "meta": "Beveled gold tag · Diamond pavé border",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2365,8 +2260,7 @@
       "meta": "Classic 3+1 Italian links · Solid gold",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "chain",
@@ -2385,8 +2279,7 @@
       "meta": "Sleek rectangular keepsake · Satin face",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "pendant",
@@ -2405,8 +2298,7 @@
       "meta": "Heraldic shield silhouette · Fine chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "pendant",
@@ -2425,8 +2317,7 @@
       "meta": "Flush bezel diamond on heavy cable",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2445,8 +2336,7 @@
       "meta": "Engraved rays · Centre point of light",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2465,8 +2355,7 @@
       "meta": "Black diamond solitaire · Heavy four-prong",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -2485,8 +2374,7 @@
       "meta": "Flush gold bezel · Clean modern profile",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -2505,8 +2393,7 @@
       "meta": "Crisp square frame · Pavé diamond grid",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -2525,8 +2412,7 @@
       "meta": "Brilliant round stone · Screw-back security",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "studs",
@@ -2545,8 +2431,7 @@
       "meta": "Micro-sculpted gold cone · Understated",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "studs",
@@ -2566,8 +2451,7 @@
       "meta": "Round diamond · Pendant",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2586,8 +2470,7 @@
       "meta": "Oval diamond · Pendant",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "pendant",
@@ -2607,8 +2490,7 @@
       "meta": "Three diamonds · Drop",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -2627,8 +2509,7 @@
       "meta": "Diamond-set · Curved bar",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bar",
@@ -2648,8 +2529,7 @@
       "meta": "Diamond-set · Open circle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2670,8 +2550,7 @@
       "meta": "Diamond accents · Fine chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -2690,8 +2569,7 @@
       "meta": "Continuous diamond strand · Collar length",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "line",
@@ -2711,8 +2589,7 @@
       "meta": "Bezel set round diamond · Fluid chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2732,8 +2609,7 @@
       "meta": "Lariat silhouette · Graduated diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -2753,8 +2629,7 @@
       "meta": "Heirloom locket · Delicate engraving",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "pendant",
@@ -2774,8 +2649,7 @@
       "meta": "V-shaped pavé bar · Sleek choker",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bar",
@@ -2795,8 +2669,7 @@
       "meta": "Radiant ray motif · Diamond centre",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2816,8 +2689,7 @@
       "meta": "Horizontal trio · Fine cable chain",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bar",
@@ -2837,8 +2709,7 @@
       "meta": "Lush green centre · Pavé collar",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -2858,8 +2729,7 @@
       "meta": "Modern links with diamond stations",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -2879,8 +2749,7 @@
       "meta": "Pear silhouette · Glistening pavé",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "pendant",
@@ -2900,8 +2769,7 @@
       "meta": "Light-catching bezels · All day shine",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -2921,8 +2789,7 @@
       "meta": "Architectural lines · Step cuts",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -2942,8 +2809,7 @@
       "meta": "Stationary diamond bar · Close fit",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bar",
@@ -2963,8 +2829,7 @@
       "meta": "Constellation motif · Subtle brilliance",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -2984,8 +2849,7 @@
       "meta": "Adjustable slide · Liquid drape",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -3005,8 +2869,7 @@
       "meta": "Pre-layered fine chains · Stations",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "chain",
@@ -3026,8 +2889,7 @@
       "meta": "Lunar arc · Micro-pavé diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -3047,8 +2909,7 @@
       "meta": "Royal gala design · Multi-diamond drop",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -3068,8 +2929,7 @@
       "meta": "Zero-prong bezel · Floats on skin",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -3089,8 +2949,7 @@
       "meta": "Oval gem · Glistening diamond halo",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "pendant",
@@ -3110,8 +2969,7 @@
       "meta": "Structured collar necklace · Solid shine",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "bar",
@@ -3131,8 +2989,7 @@
       "meta": "Blossom cluster · Soft feminine line",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -3152,8 +3009,7 @@
       "meta": "Sleek vertical bar · Baguette diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "bar",
@@ -3173,8 +3029,7 @@
       "meta": "Grand heritage collar · Dazzling drops",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "drop",
@@ -3194,8 +3049,7 @@
       "meta": "Continuous loop · Intertwined sparkle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "pendant",
@@ -3215,8 +3069,7 @@
       "meta": "Diamond choker · Classic",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -3236,8 +3089,7 @@
       "meta": "Diamond necklace · Festive",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "festive",
@@ -3257,8 +3109,7 @@
       "meta": "Diamond necklace · Statement",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "statement",
@@ -3278,8 +3129,7 @@
       "meta": "Diamond choker · Contemporary",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "contemporary",
@@ -3299,8 +3149,7 @@
       "meta": "Fancy cut diamonds · Choker",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "choker",
@@ -3320,8 +3169,7 @@
       "meta": "Round diamond · Solitaire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -3341,8 +3189,7 @@
       "meta": "Round diamond · Halo",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3361,8 +3208,7 @@
       "meta": "Diamond-set · Band",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3381,8 +3227,7 @@
       "meta": "Oval diamond · Solitaire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "solitaire",
@@ -3401,8 +3246,7 @@
       "meta": "Three diamonds · Classic",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -3421,8 +3265,7 @@
       "meta": "Diamond-set · Sculptural",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -3441,8 +3284,7 @@
       "meta": "Pavé accents · Solitaire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -3462,8 +3304,7 @@
       "meta": "Emerald cut · Geometric",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3483,8 +3324,7 @@
       "meta": "Radiant cut · Halo",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3504,8 +3344,7 @@
       "meta": "Continuous fire · Fine band",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3525,8 +3364,7 @@
       "meta": "Sculptural contour · Modern",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "sculptural",
@@ -3546,8 +3384,7 @@
       "meta": "Marquise diamond · Solitaire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "solitaire",
@@ -3567,8 +3404,7 @@
       "meta": "Cushion cut · Diamond halo",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3588,8 +3424,7 @@
       "meta": "Bezel set · Daily stack",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3609,8 +3444,7 @@
       "meta": "Three graduated stones · Classic",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -3630,8 +3464,7 @@
       "meta": "Textured gold · Statement band",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -3651,8 +3484,7 @@
       "meta": "Gentle wave · Nesting ring",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -3672,8 +3504,7 @@
       "meta": "Baguette diamonds · Modern",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -3693,8 +3524,7 @@
       "meta": "Dual band · Micro-pavé",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3714,8 +3544,7 @@
       "meta": "Minimalist band · Solitaire",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -3736,8 +3565,7 @@
       "meta": "Open architectural band",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -3757,8 +3585,7 @@
       "meta": "Diamond rays · Statement",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3778,8 +3605,7 @@
       "meta": "Entwined band · Diamond detail",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3799,8 +3625,7 @@
       "meta": "Pear cut diamond · Fine prong",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "solitaire",
@@ -3820,8 +3645,7 @@
       "meta": "Looming crown · Pavé accents",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3841,8 +3665,7 @@
       "meta": "Polished shield · Subtle stone",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "classic",
@@ -3862,8 +3685,7 @@
       "meta": "Tension setting · Modern form",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -3883,8 +3705,7 @@
       "meta": "Channel-set stones · Clean line",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3904,8 +3725,7 @@
       "meta": "Blossom motif · Fine diamonds",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -3925,8 +3745,7 @@
       "meta": "Split band · Elevated centre",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -3946,8 +3765,7 @@
       "meta": "Continuous pavé · Solid gold",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -3967,8 +3785,7 @@
       "meta": "Artisan texture · Organic finish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "classic",
@@ -3988,8 +3805,7 @@
       "meta": "Oval centre · Brilliant halo",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "halo",
@@ -4009,8 +3825,7 @@
       "meta": "Horizontal setting · Clean modern",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "solitaire",
@@ -4030,8 +3845,7 @@
       "meta": "Star-set diamonds · Flush fit",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -4051,8 +3865,7 @@
       "meta": "Fitted curve · Diamond-lined",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -4072,8 +3885,7 @@
       "meta": "Triple sparkle · Luxe statement",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "cocktail",
@@ -4093,8 +3905,7 @@
       "meta": "Elevated cathedral prongs",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -4114,8 +3925,7 @@
       "meta": "Brushed finish · Bold profile",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -4135,8 +3945,7 @@
       "meta": "Artful diamonds · Contemporary",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -4156,8 +3965,7 @@
       "meta": "Ultralight thread · Accent stone",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -4177,8 +3985,7 @@
       "meta": "Interwoven prongs · Delicate",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -4198,8 +4005,7 @@
       "meta": "Braided silhouette · Gold shine",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -4219,8 +4025,7 @@
       "meta": "Illuminated border · Oval gem",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "oval",
       "style": "halo",
@@ -4240,8 +4045,7 @@
       "meta": "Continuous loop · Diamond knot",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "sculptural",
@@ -4261,8 +4065,7 @@
       "meta": "Faceted edges · Mirror polish",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "none",
       "style": "band",
@@ -4282,8 +4085,7 @@
       "meta": "Floral prongs · Soft brilliance",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "halo",
@@ -4303,8 +4105,7 @@
       "meta": "Square brilliant · Minimalist",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "solitaire",
@@ -4324,8 +4125,7 @@
       "meta": "Five descending points of light",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -4345,8 +4145,7 @@
       "meta": "Whisper-thin band · Sparkle",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "band",
@@ -4366,8 +4165,7 @@
       "meta": "Classic seal · Subtle pavé star",
       "metal": [
         "gold",
-        "rose-gold",
-        "silver"
+        "rose-gold"
       ],
       "diamond": "round",
       "style": "classic",
@@ -4381,10 +4179,6 @@
     }
   ],
   "metals": [
-    {
-      "id": "silver",
-      "label": "Silver"
-    },
     {
       "id": "gold",
       "label": "Gold"
@@ -4435,10 +4229,6 @@
       [
         "rose-gold",
         "Rose Gold"
-      ],
-      [
-        "silver",
-        "Silver"
       ]
     ],
     "diamond": [
