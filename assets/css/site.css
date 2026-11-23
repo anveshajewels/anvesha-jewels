@@ -2560,3 +2560,6 @@ html.lenis,html.lenis body{height:auto}
 .modal-card .modal-msg + a.btn,.modal-card .modal-msg + .modal-note[style*="none"] + a.btn{margin-top:14px!important}
 @media (max-height:760px){.modal-card a.btn--block{margin-top:14px!important}}
 .modal-note + .btn--block{margin-top:0}
+
+/* option rows fill the full width whatever the number of choices (2 metals, 3 karats...) */
+@media (min-width:641px){.opt-row{grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column}}
