@@ -1114,7 +1114,8 @@
     /* one large 4:5 photo; the other photos of the piece (up to 3) sit beside it */
     /* until the real extra photos arrive, a piece with one photo also shows a close-up of it and its
        category photo, so the side column is never empty. Real photos: add "gallery" in data.js. */
-    var shots = (p.gallery && p.gallery.length > 1 ? p.gallery : [p.img, p.img + "#detail"]).slice(0, 4);
+    /* only real photos: no zoomed-in copy of the first photo as a fake second shot */
+    var shots = (p.gallery && p.gallery.length ? p.gallery : [p.img]).slice(0, 4);
     var isDetail = function (src) { return /#detail$/.test(src); };
     document.querySelector("[data-pdp-media]").innerHTML =
       '<div class="pdp-gal' + (shots.length > 1 ? " has-thumbs" : "") + '">' +
