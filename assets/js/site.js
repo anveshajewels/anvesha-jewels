@@ -1114,14 +1114,17 @@
     /* one large 4:5 photo; the other photos of the piece (up to 3) sit beside it */
     /* until the real extra photos arrive, a piece with one photo also shows a close-up of it and its
        category photo, so the side column is never empty. Real photos: add "gallery" in data.js. */
-    /* only real photos: no zoomed-in copy of the first photo as a fake second shot */
-    var shots = (p.gallery && p.gallery.length ? p.gallery : [p.img]).slice(0, 4);
+    /* necklaces only: a second "detail" shot, zoomed onto the necklace itself (the point was found
+       from where the diamonds sparkle in each photo, so it never lands on the neck) */
+    var NECK_FOCUS = {"AJ-N001":[69,54],"AJ-N002":[41,42],"AJ-N003":[56,50],"AJ-N004":[42,63],"AJ-N005":[56,64],"AJ-N006":[51,52],"AJ-N007":[47,51],"AJ-N008":[57,44],"AJ-N009":[39,58],"AJ-N010":[51,53],"AJ-N011":[47,47],"AJ-N012":[55,56],"AJ-N013":[53,43],"AJ-N014":[42,45],"AJ-N015":[55,50],"AJ-N016":[53,57],"AJ-N017":[55,49],"AJ-N018":[48,48],"AJ-N019":[51,53],"AJ-N020":[65,65],"AJ-N021":[64,65],"AJ-N022":[60,65],"AJ-N023":[46,53],"AJ-N024":[54,53],"AJ-N025":[51,35],"AJ-N026":[48,79],"AJ-N027":[34,63],"AJ-N028":[48,66],"AJ-N029":[52,56],"AJ-N030":[51,53],"AJ-N031":[51,60],"AJ-N032":[50,61],"AJ-N033":[51,47],"AJ-N035":[51,36],"AJ-N036":[54,49],"AJ-N037":[41,42]};
+    var focus = p.cat === "necklaces" ? (NECK_FOCUS[p.code] || [50, 60]) : null;
+    var shots = (p.gallery && p.gallery.length ? p.gallery : (focus ? [p.img, p.img + "#detail"] : [p.img])).slice(0, 4);
     var isDetail = function (src) { return /#detail$/.test(src); };
     document.querySelector("[data-pdp-media]").innerHTML =
       '<div class="pdp-gal' + (shots.length > 1 ? " has-thumbs" : "") + '">' +
       (shots.length > 1
         ? '<div class="pdp-side" role="list">' + shots.map(function (src, k) {
-            return '<button type="button" class="pdp-th' + (k ? "" : " is-on") + (isDetail(src) ? " is-detail" : "") + '" role="listitem" data-shot="' + k + '" aria-label="Photo ' + (k + 1) + ' of ' + esc(p.name) + '"><img src="' + src + '" alt="" loading="lazy"></button>';
+            return '<button type="button" class="pdp-th' + (k ? "" : " is-on") + (isDetail(src) ? " is-detail" : "") + '" role="listitem" data-shot="' + k + '" aria-label="Photo ' + (k + 1) + ' of ' + esc(p.name) + '"><img src="' + src + '" alt="" loading="lazy"' + (isDetail(src) && focus ? ' style="transform-origin:' + focus[0] + '% ' + focus[1] + '%"' : '') + '></button>';
           }).join("") + '</div>'
         : "") +
       '<div class="pdp-main"><img src="' + shots[0] + '" alt="' + esc(p.name) + '" data-main>' +
@@ -1274,7 +1277,7 @@
       t.addEventListener("click", function () {
         var k = Number(t.dataset.shot), main = document.querySelector("[data-main]");
         main.style.opacity = 0;
-        setTimeout(function () { main.src = shots[k]; main.classList.toggle("is-detail", isDetail(shots[k])); main.style.opacity = 1; }, 180);
+        setTimeout(function () { main.src = shots[k]; main.classList.toggle("is-detail", isDetail(shots[k])); main.style.transformOrigin = isDetail(shots[k]) && focus ? focus[0] + "% " + focus[1] + "%" : ""; main.style.opacity = 1; }, 180);
         document.querySelectorAll("[data-shot]").forEach(function (x) { x.classList.toggle("is-on", x === t); });
         var c = document.querySelector("[data-counter]");
         if (c) c.textContent = String(k + 1).padStart(2, "0") + " / " + String(shots.length).padStart(2, "0");

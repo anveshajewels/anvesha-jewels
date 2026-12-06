@@ -2139,9 +2139,9 @@ img{max-width:100%}
 /* product page: the large photo and its column fit inside the window height */
 .pdp{grid-template-columns:minmax(0,auto) minmax(320px,1fr)!important;align-items:start}
 .pdp-gal{max-width:min(704px,calc((100svh - var(--head-h,112px) - 90px) * .8 + 110px))}
-.pdp-main img.is-detail{transform:scale(1.7);transform-origin:50% 55%}
+.pdp-main img.is-detail{transform:scale(1.6);transform-origin:50% 60%}
 .pdp-main{overflow:hidden}
-.pdp-th.is-detail img{transform:scale(1.7);transform-origin:50% 55%}
+.pdp-th.is-detail img{transform:scale(1.6);transform-origin:50% 60%}
 .pdp-th{overflow:hidden}
 .pdp-info{position:sticky;top:calc(var(--head-h,112px) + 24px)}
 /* category page photo, about photos and the catalogue strip stay within the window */
